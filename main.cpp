@@ -9,7 +9,7 @@
 
 ICvar* g_pCVar = nullptr;
 
-static constexpr char PluginVersion[] = "0.6.0-dev.2";
+static constexpr char PluginVersion[] = "0.6.0";
 static constexpr char SupportedServerVersion[] = "2000950";
 static constexpr char SupportedEngineChangelist[] = "11268870";
 using ConnectFn = bool (*)(IAppSystem*, CreateInterfaceFn);
